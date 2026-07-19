@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "piloty": {
+      "type": "stdio",
+      "command": "/home/user615770186/.local/bin/uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/yiwenlu66/PiloTY.git",
+        "piloty"
+      ],
+      "env": {}
+    }
+  }
+}
