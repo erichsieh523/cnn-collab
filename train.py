@@ -20,7 +20,7 @@ from utils import accuracy
 # 範例： "augment"  /  "deep_model"  /  "lr_schedule"  /  "eval_tools"
 # =====================================================================
 ACTIVE_FEATURES = [
-    # 各組在此加入自己的功能字串
+    "trainer_ext",  # 訓練輔助工具：make_scheduler, EarlyStopping, clip_grads (features/trainer_ext.py)
 ]
 # =====================================================================
 
